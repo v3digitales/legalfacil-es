@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contrato de Alquiler LAU — LegalFácil ES</title>
+  <link rel="stylesheet" href="shared.css" />
+</head>
+<body>
+  <header class="topbar"><div class="container topbar-inner"><a href="index.html" class="brand">⚖️ LegalFácil ES</a><nav class="topbar-nav"><a href="index.html">Inicio</a><a href="aviso-legal-rgpd.html">Aviso Legal RGPD</a><a href="politica-cookies.html">Política Cookies</a><a href="contrato-alquiler.html" class="active">Contrato Alquiler</a><a href="contrato-servicios.html">Contrato Servicios</a></nav></div></header>
+  <main class="container">
+    <div class="ad-slot">Espacio Publicitario (728x90)</div>
+    <div class="split">
+      <div class="panel">
+        <h1>🏠 Contrato de Alquiler (Modelo LAU)</h1>
+        <label>Arrendador</label><input id="arr" value="Juan Pérez" oninput="genA()" />
+        <label>Arrendatario</label><input id="inq" value="Ana García" oninput="genA()" />
+        <label>Renta mensual (€)</label><input id="ren" type="number" value="950" oninput="genA()" />
+        <button class="btn" type="button" onclick="window.print()">Imprimir / Guardar PDF</button>
+      </div>
+      <div class="panel" id="prevA"></div>
+    </div>
+  </main>
+  <footer class="site-footer">© 2026 LegalFácil ES · Código PRO: <strong>LEGAL2026</strong></footer>
+  <script>
+    function genA() {
+      document.getElementById("prevA").innerHTML = `<h2>CONTRATO DE ARRENDAMIENTO DE VIVIENDA (LAU)</h2><p style="margin-top:10px;">Reunidos <strong>${document.getElementById("arr").value}</strong> (Arrendador) y <strong>${document.getElementById("inq").value}</strong> (Arrendatario), acuerdan el arrendamiento de vivienda habitual por una renta mensual de <strong>${document.getElementById("ren").value} €</strong>, con duración inicial de 1 año prorrogable hasta 5 años conforme a la Ley de Arrendamientos Urbanos.</p>`;
+    }
+    genA();
+  </script>
+</body>
+</html>
